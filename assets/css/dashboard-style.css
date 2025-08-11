@@ -1,0 +1,259 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0; 
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f2f2f2;
+  color: #000;
+  min-height: 100vh;
+  padding-top: 50px; /* untuk space navbar */
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow-y: auto; /* scroll di body */
+}
+
+/* Navbar / topbar */
+.navbar {
+  position: fixed; /* bikin navbar fix di atas */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 9999; /* agar di atas sidebar dan konten lain */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* optional */
+}
+
+.navbar .title {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.navbar .profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Search box with form */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  width: 250px;
+  transition: box-shadow 0.3s;
+}
+
+.search-box i {
+  color: #888;
+  margin-right: 8px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.search-box:focus-within {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  border-color: #999;
+}
+
+.user-icon {
+  font-size: 1.5rem;
+  margin-left: 10px;
+  color: #ffffff;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 50px; /* agar di bawah navbar */
+  left: 0;
+  width: 270px;
+  height: calc(100vh - 50px);
+  background-color: #333;
+  z-index: 999;
+}
+
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.sidebar .logo img {
+  width: 40px;
+  height: auto;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 20px;
+  padding-left: 0;
+}
+
+.sidebar ul li {
+  font-size: 13px;
+  padding: 6px 16px;
+  margin: 3px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar ul li i {
+  width: 20px;
+  text-align: center;
+}
+
+.sidebar ul li:hover, .sidebar ul li.active {
+  background-color: #555;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  flex-grow: 1;
+}
+
+/* Content */
+.main-content {
+  margin-left: 270px;
+  padding: 20px 30px;
+  background-color: #f5f5f5;
+  min-height: calc(100vh - 50px);
+  overflow-y: auto;
+  padding-top: 20px;
+}
+
+.content {
+  margin-top: 50px; /* tinggi navbar */
+  margin-left: 270px; /* lebar sidebar */
+  padding: 20px 30px;
+  width: calc(100% - 270px);
+  overflow-x: hidden;
+}
+
+.topbar {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Cards from bootstrap layout */
+.dashboard-card {
+  border-radius: 8px;
+  background-color: #ccc;
+  color: black;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.dashboard-card h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-content p {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+.card-content i {
+  font-size: 2.5rem;
+  color: gray;
+}
+
+.judul-tabel {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 20px 0 10px 0;
+}
+
+.tabel-wrapper {
+  margin-top: 10px;
+  padding: 0 12px;
+}
+
+table {
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 10px;
+  border: 1px solid #bbb;
+  text-align: center;
+}
+
+table th {
+  background-color: #bbb;
+  font-weight: 600;
+}
